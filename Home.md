@@ -8,4 +8,4 @@ This page indicates keystone events for the labeling of versions and dates.
 
 # v1: Fast Histogram Method
 
-2017-02-15-v1: fast histogram method
+**2017-02-15-v1**: fast histogram method
