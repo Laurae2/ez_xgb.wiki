@@ -1,0 +1,11 @@
+This page indicates keystone events for the labeling of versions and dates.
+
+# v2: Fast Histogram Method improvements
+
+**2017-03-31-v2**: hcho3's fixes for the improved multithreaded fast histogram.
+
+**2017-03-27-v2**: improved multithreaded fast histogram.
+
+# v1: Fast Histogram Method
+
+2017-02-15-v1: fast histogram method
